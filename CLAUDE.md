@@ -136,3 +136,23 @@ against the local stack and roll everything back.
   player or an unrostered jersey. Keep that consistent.
 - Commit messages explain *why*, especially for a non-obvious fix. Several
   bugs here were subtle enough that the reasoning is the valuable part.
+
+## Agent skills
+
+Matt Pocock's skills live in `.claude/skills/` (see its README for the source
+and how to update them).
+
+### Issue tracker
+
+GitHub Issues on nickwengle-pa/dragonstats. Cloud sessions use `gh api`, not
+`gh issue`. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default labels: `needs-triage`, `needs-info`, `ready-for-agent`,
+`ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root, created
+when first needed. See `docs/agents/domain.md`.

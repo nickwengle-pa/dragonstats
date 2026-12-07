@@ -7,8 +7,10 @@ Thumbs.db
 *.swp
 *.swo
 
-# Local assistant/tooling state
-.claude/
+# Local assistant/tooling state. Shared skills are the exception: they
+# load in every session on this repo, cloud ones included.
+.claude/*
+!.claude/skills/
 .codex/
 
 # Favicon design preview (regenerate with scripts/generate-favicon.cjs)
